@@ -1,0 +1,100 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_settings",
+  "info": {
+    "singularName": "site-setting",
+    "pluralName": "site-settings",
+    "displayName": "site-settings "
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "headerLogo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "headerLogoAlt": {
+      "type": "string"
+    },
+    "footerBannerLogo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "footerLogoAlt": {
+      "type": "string"
+    },
+    "socials": {
+      "type": "component",
+      "component": "shared.common-social-link",
+      "repeatable": true
+    },
+    "legalEntity": {
+      "type": "string"
+    },
+    "legalRights": {
+      "type": "string"
+    },
+    "attributionName": {
+      "type": "string"
+    },
+    "attributionUrl": {
+      "type": "string"
+    },
+    "attributionIcon": {
+      "type": "string"
+    },
+    "contact": {
+      "type": "component",
+      "component": "shared.contact-subject-option",
+      "repeatable": false
+    },
+    "bannerEnabled": {
+      "type": "boolean"
+    },
+    "bannerType": {
+      "type": "enumeration",
+      "enum": [
+        "info",
+        "warning",
+        "error",
+        "success"
+      ]
+    },
+    "bannerMessage": {
+      "type": "string"
+    },
+    "cookies": {
+      "type": "component",
+      "component": "shared.common-cookie-settings",
+      "repeatable": false
+    },
+    "contactCtaHeading": {
+      "type": "string"
+    },
+    "contactCtaDescription": {
+      "type": "string"
+    },
+    "contactCtaButtonText": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

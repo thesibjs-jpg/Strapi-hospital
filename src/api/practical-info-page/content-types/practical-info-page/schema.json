@@ -1,0 +1,44 @@
+{
+  "kind": "singleType",
+  "collectionName": "practical_info_pages",
+  "info": {
+    "singularName": "practical-info-page",
+    "pluralName": "practical-info-pages",
+    "displayName": "practical-info-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "subHeading": {
+      "type": "string"
+    },
+    "attentionHeading": {
+      "type": "string"
+    },
+    "attentionDescription": {
+      "type": "string"
+    },
+    "faqFirstLine": {
+      "type": "string"
+    },
+    "faqTitleOne": {
+      "type": "string"
+    },
+    "faqTitleTwo": {
+      "type": "string"
+    },
+    "faqSubTitle": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

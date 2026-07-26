@@ -1,0 +1,139 @@
+{
+  "kind": "collectionType",
+  "collectionName": "team_members",
+  "info": {
+    "singularName": "team-member",
+    "pluralName": "team-members",
+    "displayName": "Team Members"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "blog_articles": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::blog-article.blog-article",
+      "mappedBy": "relatedSpecialists"
+    },
+    "fullName": {
+      "type": "string",
+      "required": true
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "fullName",
+      "required": true
+    },
+    "designation": {
+      "type": "string",
+      "required": true
+    },
+    "profession": {
+      "type": "enumeration",
+      "enum": [
+        "medecinegenerale",
+        "dietetique",
+        "kinesitherapie",
+        "logopedie",
+        "neuropsychologie",
+        "psychologie",
+        "psych omotricite",
+        "administration"
+      ]
+    },
+    "cardImage": {
+      "type": "media",
+      "multiple": false,
+      "required": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "profileImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "phoneDisplay": {
+      "type": "string"
+    },
+    "phoneLink": {
+      "type": "string"
+    },
+    "spokenLanguages": {
+      "type": "json"
+    },
+    "profileDescription": {
+      "type": "blocks"
+    },
+    "absenceEnabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "absenceHeading": {
+      "type": "string"
+    },
+    "absenceDescription": {
+      "type": "string"
+    },
+    "appointmentHeading": {
+      "type": "string"
+    },
+    "appointmentText": {
+      "type": "string"
+    },
+    "contactHeading": {
+      "type": "string"
+    },
+    "contactDescription": {
+      "type": "string"
+    },
+    "consultationHoursHeading": {
+      "type": "string"
+    },
+    "consultationHoursText": {
+      "type": "string"
+    },
+    "scheduleEntries": {
+      "type": "component",
+      "component": "shared.team-schedule-entry",
+      "repeatable": true
+    },
+    "articleHeading": {
+      "type": "string"
+    },
+    "articleDescription": {
+      "type": "string"
+    },
+    "onlineBookingEnabled": {
+      "type": "boolean",
+      "default": false
+    },
+    "onlineBookingText": {
+      "type": "string"
+    },
+    "onlineBookingUrl": {
+      "type": "string"
+    },
+    "sortOrder": {
+      "type": "integer",
+      "default": 0
+    },
+    "services": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::service.service",
+      "mappedBy": "team_members"
+    }
+  }
+}

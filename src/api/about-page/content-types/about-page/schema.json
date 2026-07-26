@@ -1,0 +1,107 @@
+{
+  "kind": "singleType",
+  "collectionName": "about_pages",
+  "info": {
+    "singularName": "about-page",
+    "pluralName": "about-pages",
+    "displayName": "about-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroTitlePartOne": {
+      "type": "string"
+    },
+    "heroTitlePartTwo": {
+      "type": "string"
+    },
+    "heroTitlePartThree": {
+      "type": "string"
+    },
+    "heroTitlePartFour": {
+      "type": "string"
+    },
+    "heroDescription": {
+      "type": "string"
+    },
+    "heroButtonText": {
+      "type": "string"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "storyTag": {
+      "type": "string"
+    },
+    "storyHeading": {
+      "type": "string"
+    },
+    "storyDescriptionOne": {
+      "type": "string"
+    },
+    "storyDescriptionTwo": {
+      "type": "blocks"
+    },
+    "storyCtaText": {
+      "type": "string"
+    },
+    "storyImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "teamTag": {
+      "type": "string"
+    },
+    "teamHeading": {
+      "type": "string"
+    },
+    "teamDescriptionOne": {
+      "type": "string"
+    },
+    "teamDescriptionTwo": {
+      "type": "blocks"
+    },
+    "teamCtaText": {
+      "type": "string"
+    },
+    "teamImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "finalCtaHeading": {
+      "type": "string"
+    },
+    "finalCtaDescription": {
+      "type": "string"
+    },
+    "finalCtaButtonText": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

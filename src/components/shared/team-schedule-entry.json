@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_team_schedule_entries",
+  "info": {
+    "displayName": "team.schedule-entry"
+  },
+  "options": {},
+  "attributes": {
+    "day": {
+      "type": "enumeration",
+      "enum": [
+        "lundi",
+        "mardi",
+        "mercredi",
+        "jeudi",
+        "vendredi",
+        "samedi",
+        "dimanche"
+      ]
+    },
+    "morning": {
+      "type": "string"
+    },
+    "afternoon": {
+      "type": "string"
+    },
+    "closed": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "config": {}
+}

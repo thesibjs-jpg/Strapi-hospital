@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_common_cookie_settings",
+  "info": {
+    "displayName": "common.cookie-settings"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "body": {
+      "type": "string"
+    },
+    "privacyLinkLabel": {
+      "type": "string"
+    },
+    "acceptLabel": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

@@ -1,0 +1,65 @@
+{
+  "kind": "singleType",
+  "collectionName": "cancellation_pages",
+  "info": {
+    "singularName": "cancellation-page",
+    "pluralName": "cancellation-pages",
+    "displayName": "cancellation-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "pageTitle": {
+      "type": "string"
+    },
+    "pageDescription": {
+      "type": "string"
+    },
+    "alertTitle": {
+      "type": "string"
+    },
+    "alertBody": {
+      "type": "string"
+    },
+    "onlineHeading": {
+      "type": "string"
+    },
+    "onlineDescription": {
+      "type": "string"
+    },
+    "onlineCta": {
+      "type": "string"
+    },
+    "onlineLink": {
+      "type": "string"
+    },
+    "phoneHeading": {
+      "type": "string"
+    },
+    "phoneDescription": {
+      "type": "string"
+    },
+    "phoneNumberDisplay": {
+      "type": "string"
+    },
+    "phoneNumberLink": {
+      "type": "string"
+    },
+    "phoneCta": {
+      "type": "string"
+    },
+    "appointmentHeading": {
+      "type": "string"
+    },
+    "appointmentText": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

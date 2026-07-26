@@ -1,0 +1,45 @@
+{
+  "kind": "singleType",
+  "collectionName": "ui_messages",
+  "info": {
+    "singularName": "ui-message",
+    "pluralName": "ui-messages",
+    "displayName": "ui-messages"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "notFoundTitle": {
+      "type": "string"
+    },
+    "notFoundDescription": {
+      "type": "string"
+    },
+    "notFoundCtaLabel": {
+      "type": "string"
+    },
+    "notFoundCtaHref": {
+      "type": "string"
+    },
+    "errorEyebrow": {
+      "type": "string"
+    },
+    "errorHomeLabel": {
+      "type": "string"
+    },
+    "errorRetryLabel": {
+      "type": "string"
+    },
+    "errorContactLabel": {
+      "type": "string"
+    },
+    "errorFallbackDescription": {
+      "type": "string"
+    },
+    "errorUnknown": {
+      "type": "string"
+    }
+  }
+}

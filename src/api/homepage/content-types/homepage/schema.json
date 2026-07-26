@@ -1,0 +1,127 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "homepage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "heroHeadingPrefix": {
+      "type": "string"
+    },
+    "heroHeadingHighlight": {
+      "type": "string"
+    },
+    "heroHeadingConnector": {
+      "type": "string"
+    },
+    "heroHeadingSuffixHighlight": {
+      "type": "string"
+    },
+    "heroDescriptionLines": {
+      "type": "component",
+      "component": "shared.common-text-line",
+      "repeatable": true
+    },
+    "heroCtaPrimary": {
+      "type": "string"
+    },
+    "heroCtaSecondary": {
+      "type": "string"
+    },
+    "heroImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "quickActionsTitle": {
+      "type": "string"
+    },
+    "quickActions": {
+      "type": "component",
+      "component": "shared.quick-actions",
+      "repeatable": true
+    },
+    "newsFirstLine": {
+      "type": "string"
+    },
+    "newsTitleOne": {
+      "type": "string"
+    },
+    "newsTitleTwo": {
+      "type": "string"
+    },
+    "newsDescription": {
+      "type": "string"
+    },
+    "newsSeeAllText": {
+      "type": "string"
+    },
+    "servicesFirstLine": {
+      "type": "string"
+    },
+    "servicesTitleOne": {
+      "type": "string"
+    },
+    "servicesTitleTwo": {
+      "type": "string"
+    },
+    "servicesTitleThree": {
+      "type": "string"
+    },
+    "servicesTitleFour": {
+      "type": "string"
+    },
+    "servicesSubTitle": {
+      "type": "string"
+    },
+    "teamFirstLine": {
+      "type": "string"
+    },
+    "teamTitleOne": {
+      "type": "string"
+    },
+    "teamTitleTwo": {
+      "type": "string"
+    },
+    "teamSubTitle": {
+      "type": "string"
+    },
+    "hiringHeading": {
+      "type": "string"
+    },
+    "hiringDescription": {
+      "type": "string"
+    },
+    "hiringButtonText": {
+      "type": "string"
+    },
+    "faqFirstLine": {
+      "type": "string"
+    },
+    "faqTitleOne": {
+      "type": "string"
+    },
+    "faqTitleTwo": {
+      "type": "string"
+    },
+    "faqSubTitle": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

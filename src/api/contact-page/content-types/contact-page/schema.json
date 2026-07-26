@@ -1,0 +1,139 @@
+{
+  "kind": "singleType",
+  "collectionName": "contact_pages",
+  "info": {
+    "singularName": "contact-page",
+    "pluralName": "contact-pages",
+    "displayName": "contact-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "pageTitle": {
+      "type": "string"
+    },
+    "pageSubtitle": {
+      "type": "string"
+    },
+    "submitLabel": {
+      "type": "string"
+    },
+    "recaptchaNotice": {
+      "type": "string"
+    },
+    "recaptchaError": {
+      "type": "string"
+    },
+    "toastFixErrors": {
+      "type": "string"
+    },
+    "toastSpamFailed": {
+      "type": "string"
+    },
+    "toastSuccess": {
+      "type": "string"
+    },
+    "firstNameLabel": {
+      "type": "string"
+    },
+    "firstNamePlaceholder": {
+      "type": "string"
+    },
+    "firstNameRequired": {
+      "type": "string"
+    },
+    "lastNameLabel": {
+      "type": "string"
+    },
+    "lastNamePlaceholder": {
+      "type": "string"
+    },
+    "lastNameRequired": {
+      "type": "string"
+    },
+    "emailLabel": {
+      "type": "string"
+    },
+    "emailPlaceholder": {
+      "type": "string"
+    },
+    "emailInvalid": {
+      "type": "string"
+    },
+    "phoneLabel": {
+      "type": "string"
+    },
+    "phonePlaceholder": {
+      "type": "string"
+    },
+    "phoneInvalid": {
+      "type": "string"
+    },
+    "subjectLabel": {
+      "type": "string"
+    },
+    "subjectPlaceholder": {
+      "type": "string"
+    },
+    "subjectRequired": {
+      "type": "string"
+    },
+    "subjectOptions": {
+      "type": "component",
+      "component": "shared.contact-subject-option",
+      "repeatable": true
+    },
+    "messageLabel": {
+      "type": "string"
+    },
+    "messagePlaceholder": {
+      "type": "string"
+    },
+    "messageRequired": {
+      "type": "string"
+    },
+    "messageMinLength": {
+      "type": "integer"
+    },
+    "termsLabel": {
+      "type": "string"
+    },
+    "termsRequired": {
+      "type": "string"
+    },
+    "howToFindUsTitle": {
+      "type": "string"
+    },
+    "howToFindUsDescription": {
+      "type": "string"
+    },
+    "faqFirstLine": {
+      "type": "string"
+    },
+    "faqTitleOne": {
+      "type": "string"
+    },
+    "faqTitleTwo": {
+      "type": "string"
+    },
+    "faqSubTitle": {
+      "type": "string"
+    },
+    "finalCtaHeading": {
+      "type": "string"
+    },
+    "finalCtaDescription": {
+      "type": "string"
+    },
+    "finalCtaButtonText": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

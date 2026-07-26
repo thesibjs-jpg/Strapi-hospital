@@ -1,0 +1,38 @@
+{
+  "kind": "singleType",
+  "collectionName": "legal_pages",
+  "info": {
+    "singularName": "legal-page",
+    "pluralName": "legal-pages",
+    "displayName": "legal-pages"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "termsTitle": {
+      "type": "string"
+    },
+    "termsIntro": {
+      "type": "string"
+    },
+    "termsBody": {
+      "type": "blocks"
+    },
+    "privacyTitle": {
+      "type": "string"
+    },
+    "privacyIntro": {
+      "type": "string"
+    },
+    "privacyBody": {
+      "type": "blocks"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

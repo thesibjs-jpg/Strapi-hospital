@@ -1,0 +1,79 @@
+{
+  "collectionName": "components_shared_common_contact_blocks",
+  "info": {
+    "displayName": "common.contact-block"
+  },
+  "options": {},
+  "attributes": {
+    "addressLineText": {
+      "type": "string"
+    },
+    "addressLineOne": {
+      "type": "string"
+    },
+    "addressLineTwo": {
+      "type": "string"
+    },
+    "addressLink": {
+      "type": "string"
+    },
+    "addressIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "contactUsHeading": {
+      "type": "string"
+    },
+    "contactButtonText": {
+      "type": "string"
+    },
+    "contactButtonLink": {
+      "type": "string"
+    },
+    "contactIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "telephone": {
+      "type": "string"
+    },
+    "openingHoursHeading": {
+      "type": "string"
+    },
+    "openingHoursText": {
+      "type": "string"
+    },
+    "openingHours": {
+      "type": "string"
+    },
+    "openingHoursIcon": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "mapEmbedTitle": {
+      "type": "string"
+    },
+    "mapEmbedSrc": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

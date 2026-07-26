@@ -1,0 +1,35 @@
+{
+  "kind": "singleType",
+  "collectionName": "jobs_pages",
+  "info": {
+    "singularName": "jobs-page",
+    "pluralName": "jobs-pages",
+    "displayName": "jobs-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "headingOne": {
+      "type": "string"
+    },
+    "headingTwo": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "noOpeningsTitle": {
+      "type": "string"
+    },
+    "noOpeningsDescription": {
+      "type": "string"
+    },
+    "seo": {
+      "type": "component",
+      "component": "shared.common-seo",
+      "repeatable": false
+    }
+  }
+}

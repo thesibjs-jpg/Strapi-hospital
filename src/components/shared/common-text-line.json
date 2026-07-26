@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_shared_common_text_lines",
+  "info": {
+    "displayName": "common.text-line"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    }
+  },
+  "config": {}
+}
