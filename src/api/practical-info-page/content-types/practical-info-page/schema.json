@@ -35,6 +35,9 @@
     "faqSubTitle": {
       "type": "string"
     },
+    "absence": {
+      "type": "string"
+    },
     "seo": {
       "type": "component",
       "component": "shared.common-seo",

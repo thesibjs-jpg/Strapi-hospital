@@ -59,7 +59,7 @@
     },
     "contact": {
       "type": "component",
-      "component": "shared.contact-subject-option",
+      "component": "shared.common-contact-block",
       "repeatable": false
     },
     "bannerEnabled": {

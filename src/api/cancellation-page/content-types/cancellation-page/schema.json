@@ -56,6 +56,12 @@
     "appointmentText": {
       "type": "string"
     },
+    "reminder": {
+      "type": "string"
+    },
+    "form": {
+      "type": "string"
+    },
     "seo": {
       "type": "component",
       "component": "shared.common-seo",

@@ -43,16 +43,10 @@
       "type": "date",
       "required": true
     },
-    "blog_articles": {
-      "type": "relation",
-      "relation": "oneToMany",
-      "target": "api::blog-article.blog-article",
-      "mappedBy": "category"
-    },
-    "category": {
+    "blog_category": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::blog-article.blog-article",
+      "target": "api::blog-category.blog-category",
       "inversedBy": "blog_articles"
     },
     "author": {

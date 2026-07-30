@@ -1,0 +1,48 @@
+{
+  "kind": "singleType",
+  "collectionName": "profile_pages",
+  "info": {
+    "singularName": "profile-page",
+    "pluralName": "profile-pages",
+    "displayName": "profile-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "languagesLabel": {
+      "type": "string"
+    },
+    "onlineHeading": {
+      "type": "string"
+    },
+    "onlineDescription": {
+      "type": "string"
+    },
+    "phoneDescription": {
+      "type": "string"
+    },
+    "phoneCta": {
+      "type": "string"
+    },
+    "scheduleClosedLabel": {
+      "type": "string"
+    },
+    "articlesHeading": {
+      "type": "string"
+    },
+    "articlesDescription": {
+      "type": "string"
+    },
+    "articlesCta": {
+      "type": "string"
+    },
+    "otherServicesHeading": {
+      "type": "string"
+    },
+    "otherServicesDescription": {
+      "type": "string"
+    }
+  }
+}

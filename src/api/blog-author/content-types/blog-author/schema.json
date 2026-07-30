@@ -20,10 +20,11 @@
       "targetField": "name",
       "required": true
     },
-    "teamMember": {
+    "team_member": {
       "type": "relation",
       "relation": "oneToOne",
-      "target": "api::blog-article.blog-article"
+      "target": "api::team-member.team-member",
+      "inversedBy": "blog_author"
     },
     "isActive": {
       "type": "boolean",

@@ -39,7 +39,7 @@
         "logopedie",
         "neuropsychologie",
         "psychologie",
-        "psych omotricite",
+        "psychomotricite",
         "administration"
       ]
     },
@@ -134,6 +134,18 @@
       "relation": "manyToMany",
       "target": "api::service.service",
       "mappedBy": "team_members"
+    },
+    "absence": {
+      "type": "string"
+    },
+    "presentation": {
+      "type": "string"
+    },
+    "blog_author": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::blog-author.blog-author",
+      "mappedBy": "team_member"
     }
   }
 }

@@ -1,0 +1,39 @@
+{
+  "kind": "singleType",
+  "collectionName": "faqs_pages",
+  "info": {
+    "singularName": "faqs-page",
+    "pluralName": "faqs-pages",
+    "displayName": "faqs-page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "faqFirstLine": {
+      "type": "string"
+    },
+    "faqSubHeadingDescription": {
+      "type": "string"
+    },
+    "faqSubHeadingDescriptionInformationsPratiques": {
+      "type": "string"
+    },
+    "faqsubTitleOne": {
+      "type": "string"
+    },
+    "faqsubTitleTwo": {
+      "type": "string"
+    },
+    "contactFaqHeading": {
+      "type": "string"
+    },
+    "profileFaqFirstLine": {
+      "type": "string"
+    },
+    "profileFaqSubHeadingDescription": {
+      "type": "string"
+    }
+  }
+}

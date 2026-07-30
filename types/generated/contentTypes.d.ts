@@ -511,12 +511,14 @@ export interface ApiAppointmentsPageAppointmentsPage
     annulationLinkHref: Schema.Attribute.String;
     annulationLinkText: Schema.Attribute.String;
     annulationTitle: Schema.Attribute.String;
+    attention: Schema.Attribute.String;
     chooseAmongPrefix: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
     descriptionOne: Schema.Attribute.String;
     headingOne: Schema.Attribute.String;
+    importantInfo: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -549,15 +551,11 @@ export interface ApiBlogArticleBlogArticle extends Struct.CollectionTypeSchema {
       'manyToOne',
       'api::blog-author.blog-author'
     >;
-    blog_articles: Schema.Attribute.Relation<
-      'oneToMany',
-      'api::blog-article.blog-article'
+    blog_category: Schema.Attribute.Relation<
+      'manyToOne',
+      'api::blog-category.blog-category'
     >;
     body: Schema.Attribute.Blocks & Schema.Attribute.Required;
-    category: Schema.Attribute.Relation<
-      'manyToOne',
-      'api::blog-article.blog-article'
-    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -613,9 +611,9 @@ export interface ApiBlogAuthorBlogAuthor extends Struct.CollectionTypeSchema {
     name: Schema.Attribute.String & Schema.Attribute.Required;
     publishedAt: Schema.Attribute.DateTime;
     slug: Schema.Attribute.UID<'name'> & Schema.Attribute.Required;
-    teamMember: Schema.Attribute.Relation<
+    team_member: Schema.Attribute.Relation<
       'oneToOne',
-      'api::blog-article.blog-article'
+      'api::team-member.team-member'
     >;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -635,6 +633,10 @@ export interface ApiBlogCategoryBlogCategory
     draftAndPublish: true;
   };
   attributes: {
+    blog_articles: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::blog-article.blog-article'
+    >;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -674,6 +676,7 @@ export interface ApiCancellationPageCancellationPage
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    form: Schema.Attribute.String;
     locale: Schema.Attribute.String & Schema.Attribute.Private;
     localizations: Schema.Attribute.Relation<
       'oneToMany',
@@ -692,6 +695,7 @@ export interface ApiCancellationPageCancellationPage
     phoneNumberDisplay: Schema.Attribute.String;
     phoneNumberLink: Schema.Attribute.String;
     publishedAt: Schema.Attribute.DateTime;
+    reminder: Schema.Attribute.String;
     seo: Schema.Attribute.Component<'shared.common-seo', false>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
@@ -800,6 +804,41 @@ export interface ApiFaqFaq extends Struct.CollectionTypeSchema {
   };
 }
 
+export interface ApiFaqsPageFaqsPage extends Struct.SingleTypeSchema {
+  collectionName: 'faqs_pages';
+  info: {
+    displayName: 'faqs-page';
+    pluralName: 'faqs-pages';
+    singularName: 'faqs-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    contactFaqHeading: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    faqFirstLine: Schema.Attribute.String;
+    faqSubHeadingDescription: Schema.Attribute.String;
+    faqSubHeadingDescriptionInformationsPratiques: Schema.Attribute.String;
+    faqsubTitleOne: Schema.Attribute.String;
+    faqsubTitleTwo: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::faqs-page.faqs-page'
+    > &
+      Schema.Attribute.Private;
+    profileFaqFirstLine: Schema.Attribute.String;
+    profileFaqSubHeadingDescription: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
 export interface ApiHomepageHomepage extends Struct.SingleTypeSchema {
   collectionName: 'homepages';
   info: {
@@ -874,6 +913,7 @@ export interface ApiJobsPageJobsPage extends Struct.SingleTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    careers: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -942,6 +982,7 @@ export interface ApiPracticalInfoPagePracticalInfoPage
     draftAndPublish: true;
   };
   attributes: {
+    absence: Schema.Attribute.String;
     attentionDescription: Schema.Attribute.String;
     attentionHeading: Schema.Attribute.String;
     createdAt: Schema.Attribute.DateTime;
@@ -961,6 +1002,44 @@ export interface ApiPracticalInfoPagePracticalInfoPage
     publishedAt: Schema.Attribute.DateTime;
     seo: Schema.Attribute.Component<'shared.common-seo', false>;
     subHeading: Schema.Attribute.String;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiProfilePageProfilePage extends Struct.SingleTypeSchema {
+  collectionName: 'profile_pages';
+  info: {
+    displayName: 'profile-page';
+    pluralName: 'profile-pages';
+    singularName: 'profile-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    articlesCta: Schema.Attribute.String;
+    articlesDescription: Schema.Attribute.String;
+    articlesHeading: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    languagesLabel: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::profile-page.profile-page'
+    > &
+      Schema.Attribute.Private;
+    onlineDescription: Schema.Attribute.String;
+    onlineHeading: Schema.Attribute.String;
+    otherServicesDescription: Schema.Attribute.String;
+    otherServicesHeading: Schema.Attribute.String;
+    phoneCta: Schema.Attribute.String;
+    phoneDescription: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
+    scheduleClosedLabel: Schema.Attribute.String;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1029,7 +1108,7 @@ export interface ApiSiteSettingSiteSetting extends Struct.SingleTypeSchema {
     bannerType: Schema.Attribute.Enumeration<
       ['info', 'warning', 'error', 'success']
     >;
-    contact: Schema.Attribute.Component<'shared.contact-subject-option', false>;
+    contact: Schema.Attribute.Component<'shared.common-contact-block', false>;
     contactCtaButtonText: Schema.Attribute.String;
     contactCtaDescription: Schema.Attribute.String;
     contactCtaHeading: Schema.Attribute.String;
@@ -1073,6 +1152,7 @@ export interface ApiTeamMemberTeamMember extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
+    absence: Schema.Attribute.String;
     absenceDescription: Schema.Attribute.String;
     absenceEnabled: Schema.Attribute.Boolean &
       Schema.Attribute.DefaultTo<false>;
@@ -1084,6 +1164,10 @@ export interface ApiTeamMemberTeamMember extends Struct.CollectionTypeSchema {
     blog_articles: Schema.Attribute.Relation<
       'manyToMany',
       'api::blog-article.blog-article'
+    >;
+    blog_author: Schema.Attribute.Relation<
+      'oneToOne',
+      'api::blog-author.blog-author'
     >;
     cardImage: Schema.Attribute.Media<
       'images' | 'files' | 'videos' | 'audios'
@@ -1110,6 +1194,7 @@ export interface ApiTeamMemberTeamMember extends Struct.CollectionTypeSchema {
     onlineBookingUrl: Schema.Attribute.String;
     phoneDisplay: Schema.Attribute.String;
     phoneLink: Schema.Attribute.String;
+    presentation: Schema.Attribute.String;
     profession: Schema.Attribute.Enumeration<
       [
         'medecinegenerale',
@@ -1118,7 +1203,7 @@ export interface ApiTeamMemberTeamMember extends Struct.CollectionTypeSchema {
         'logopedie',
         'neuropsychologie',
         'psychologie',
-        'psych omotricite',
+        'psychomotricite',
         'administration',
       ]
     >;
@@ -1135,6 +1220,39 @@ export interface ApiTeamMemberTeamMember extends Struct.CollectionTypeSchema {
     slug: Schema.Attribute.UID<'fullName'> & Schema.Attribute.Required;
     sortOrder: Schema.Attribute.Integer & Schema.Attribute.DefaultTo<0>;
     spokenLanguages: Schema.Attribute.JSON;
+    updatedAt: Schema.Attribute.DateTime;
+    updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+  };
+}
+
+export interface ApiTeamPageTeamPage extends Struct.SingleTypeSchema {
+  collectionName: 'team_pages';
+  info: {
+    displayName: 'team-page';
+    pluralName: 'team-pages';
+    singularName: 'team-page';
+  };
+  options: {
+    draftAndPublish: true;
+  };
+  attributes: {
+    chooseAmongPrefix: Schema.Attribute.String;
+    createdAt: Schema.Attribute.DateTime;
+    createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
+      Schema.Attribute.Private;
+    heroDescription: Schema.Attribute.String;
+    heroImage: Schema.Attribute.Media<'images' | 'files' | 'videos' | 'audios'>;
+    heroTitle: Schema.Attribute.String;
+    locale: Schema.Attribute.String & Schema.Attribute.Private;
+    localizations: Schema.Attribute.Relation<
+      'oneToMany',
+      'api::team-page.team-page'
+    > &
+      Schema.Attribute.Private;
+    professionalsDescription: Schema.Attribute.String;
+    professionalsHeading: Schema.Attribute.String;
+    publishedAt: Schema.Attribute.DateTime;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -1697,13 +1815,16 @@ declare module '@strapi/strapi' {
       'api::cancellation-page.cancellation-page': ApiCancellationPageCancellationPage;
       'api::contact-page.contact-page': ApiContactPageContactPage;
       'api::faq.faq': ApiFaqFaq;
+      'api::faqs-page.faqs-page': ApiFaqsPageFaqsPage;
       'api::homepage.homepage': ApiHomepageHomepage;
       'api::jobs-page.jobs-page': ApiJobsPageJobsPage;
       'api::legal-page.legal-page': ApiLegalPageLegalPage;
       'api::practical-info-page.practical-info-page': ApiPracticalInfoPagePracticalInfoPage;
+      'api::profile-page.profile-page': ApiProfilePageProfilePage;
       'api::service.service': ApiServiceService;
       'api::site-setting.site-setting': ApiSiteSettingSiteSetting;
       'api::team-member.team-member': ApiTeamMemberTeamMember;
+      'api::team-page.team-page': ApiTeamPageTeamPage;
       'api::ui-message.ui-message': ApiUiMessageUiMessage;
       'plugin::content-releases.release': PluginContentReleasesRelease;
       'plugin::content-releases.release-action': PluginContentReleasesReleaseAction;

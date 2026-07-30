@@ -41,6 +41,12 @@
     "chooseAmongPrefix": {
       "type": "string"
     },
+    "attention": {
+      "type": "string"
+    },
+    "importantInfo": {
+      "type": "string"
+    },
     "seo": {
       "type": "component",
       "component": "shared.common-seo",

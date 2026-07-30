@@ -26,6 +26,9 @@
     "noOpeningsDescription": {
       "type": "string"
     },
+    "careers": {
+      "type": "string"
+    },
     "seo": {
       "type": "component",
       "component": "shared.common-seo",
