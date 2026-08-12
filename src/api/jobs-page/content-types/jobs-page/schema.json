@@ -26,8 +26,14 @@
     "noOpeningsDescription": {
       "type": "string"
     },
-    "careers": {
+    "careersHeadingOne": {
       "type": "string"
+    },
+    "careersHeadingTwo": {
+      "type": "string"
+    },
+    "careersDescription": {
+      "type": "blocks"
     },
     "seo": {
       "type": "component",

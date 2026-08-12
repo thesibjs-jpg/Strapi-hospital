@@ -41,10 +41,16 @@
     "chooseAmongPrefix": {
       "type": "string"
     },
-    "attention": {
+    "attentionTitle": {
       "type": "string"
     },
-    "importantInfo": {
+    "attentionText": {
+      "type": "string"
+    },
+    "importantInfoBody": {
+      "type": "blocks"
+    },
+    "importantInfoTitle": {
       "type": "string"
     },
     "seo": {

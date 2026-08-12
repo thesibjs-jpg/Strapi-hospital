@@ -35,8 +35,11 @@
     "faqSubTitle": {
       "type": "string"
     },
-    "absence": {
+    "absenceHeading": {
       "type": "string"
+    },
+    "absenceDescription": {
+      "type": "blocks"
     },
     "seo": {
       "type": "component",

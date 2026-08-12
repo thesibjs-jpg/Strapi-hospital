@@ -56,10 +56,22 @@
     "appointmentText": {
       "type": "string"
     },
-    "reminder": {
+    "reminderBannerTitle": {
       "type": "string"
     },
-    "form": {
+    "reminderBannerBody": {
+      "type": "blocks"
+    },
+    "formHeading": {
+      "type": "string"
+    },
+    "formDescription": {
+      "type": "blocks"
+    },
+    "formCta": {
+      "type": "string"
+    },
+    "formLink": {
       "type": "string"
     },
     "seo": {

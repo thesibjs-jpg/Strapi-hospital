@@ -32,7 +32,7 @@
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::blog-article.blog-article",
-      "mappedBy": "blog_category"
+      "mappedBy": "category"
     }
   }
 }
